@@ -48,3 +48,5 @@ Trạng thái dự án (Project Status):
 
 ### 6. Thông tin liên lạc
 - Email: 12345679mihhoa@gmail.com
+![image](./images/qr_github.png)
+*QR Github*
