@@ -1,0 +1,6 @@
+Ubuntu_server/CentOS7
+User: test
+Password: 123456
+
+User: root
+Password: 123456
